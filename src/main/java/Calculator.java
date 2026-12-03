@@ -2,7 +2,7 @@ public class Calculator {
 
 
 
-    public void calculate(String a,String b,String operator){
+    public static int calculate(String a,String b,String operator){
         int first_num;
         int second_num;
         try{
