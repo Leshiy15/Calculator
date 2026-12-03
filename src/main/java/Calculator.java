@@ -17,36 +17,34 @@ public class Calculator {
 
         switch (operator){
             case "+":
-                System.out.printf("%d %s %d = %d", first_num, operator, second_num, first_num + second_num);
-                System.out.println();
-                break;
+                return first_num + second_num;
 
             case "-":
 
-                System.out.printf("%d %s %d = %d", first_num, operator, second_num, first_num - second_num);
-                System.out.println();
-                break;
+                return first_num - second_num;
 
             case "*":
 
-                System.out.printf("%d %s %d = %d", first_num, operator, second_num, first_num * second_num);
-                System.out.println();
-                break;
+                return first_num * second_num;
 
             case "/":
-                try {
-                    System.out.printf("%d %s %d = %d", first_num, operator, second_num, first_num / second_num);
-                    System.out.println();
-                    break;
-                }catch (ArithmeticException e) {
-                    throw new ArithmeticException ("Нельзя делить на ноль");
+                division(first_num,second_num);
+                return first_num / second_num;
 
                 }
 
-            default: throw new IllegalArgumentException("Неизвестный оператор " + operator);
+            throw new IllegalArgumentException("Неизвестный оператор " + operator);
         }
+
+
+        public static void division(int first,int second) {
+            if (second == 0){
+                throw new ArithmeticException("На ноль делить нельзя");
+            }
+
+            }
 
 
 
     }
-}
+
