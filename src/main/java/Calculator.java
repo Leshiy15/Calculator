@@ -2,12 +2,12 @@ public class Calculator {
 
 
 
-    public static int calculate(String a,String b,String operator){
-        int first_num;
-        int second_num;
+    public static double calculate(String a,String b,String operator){
+        double first_num;
+        double second_num;
         try{
-            first_num = Integer.parseInt(a.trim());
-            second_num = Integer.parseInt(b.trim());
+            first_num = Double.parseDouble(a.trim());
+            second_num = Double.parseDouble(b.trim());
 
         } catch (NumberFormatException e) {
             throw new IllegalArgumentException("Неккоректый ввод данных");
@@ -37,7 +37,7 @@ public class Calculator {
         }
 
 
-        public static void division(int first,int second) {
+        public static void division(double first,double second) {
             if (second == 0){
                 throw new ArithmeticException("На ноль делить нельзя");
             }

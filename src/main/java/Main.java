@@ -1,7 +1,6 @@
 public class Main {
-    static void main() {
+     static void main() {
         Launch.launch();
-
     }
 
 }
