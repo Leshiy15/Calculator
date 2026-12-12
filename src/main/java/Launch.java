@@ -9,6 +9,14 @@ public class Launch {
             word = scanner.nextLine();
             if (word.equals("exit")) {
                 break;
+            } else if (word.equals("history")) {
+
+            }else if (word.equals("last")) {
+
+            }else if (word.equals("clear")) {
+
+            }else if (word.equals("help")) {
+
             }
 
             String[] example = word.split(" ");
